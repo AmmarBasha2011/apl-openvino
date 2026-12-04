@@ -1,0 +1,20 @@
+{
+  "name": "openvino",
+  "package": "openvino",
+  "version": "1.0.0",
+  "title": "مكتبة openvino — مكتبة openvino للغة APL للغة APL",
+  "description": "مكتبة openvino للغة APL. كلمات عربية للغة APL تلف حزمة openvino.",
+  "entry": "openvino_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openvino"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openvino"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openvino"
+}
